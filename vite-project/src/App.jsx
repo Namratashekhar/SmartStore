@@ -17,7 +17,7 @@ function App() {
         title="Smart Watch"
         description="Advanced smartwatch with fitness tracking"
         price={349.99}
-        imageUrl="https://store.storeimages.cdn-apple.com/4668/as-images.apple.com/is/watch-card-40-se-202403?wid=680&hei=528&fmt=p-jpg&qlt=95&.v=1707854582476"
+        imageUrl="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTx9jfltcmpWFyvr9eX0f8A40YN2iF3wlNQQA&s"
       />
 
       <ProductCard
