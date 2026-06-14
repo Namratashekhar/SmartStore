@@ -4,17 +4,16 @@
   border-radius: 8px;               
   padding: 16px;                     
   text-align: center;                
-  width: 220px;                      
+  width: 250px;                      
   margin: 16px;                      
   box-shadow: 2px 2px 8px rgba(0,0,0,0.1); 
   display: inline-block;             
-  vertical-align: top;
   background-color: #fff;
 }
 
 .product-image {
-  width: 100%;                        /* image fills card width */
-  height: auto;                       /* maintain aspect ratio */
+  width: 100%;                        
+  height: auto;                       
   border-radius: 8px;
   font-size: bold;
 }
